@@ -1,5 +1,27 @@
 # Release notes
 
+## 0.4.5 Windows - 2026-11-03
+
+[Windows x64 release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5).
+
+- ZoomIO packet FIFO support in the editor and simulator, CAN message handling,
+  and binary event-log reporting of lost messages.
+- WiliBlocks live values and variables, execution markers, resume, run-to-step,
+  and AI Action steps; a Scripts view that saves scripts with the setup.
+- Searchable plugin browser with previews and Help, plugin hot-loading, and
+  updated AI Workbench project templates for GUI views and device apps.
+- T1Sim and Porpoise firmware-update support and standalone updating from
+  disconnected consoles; existing installations are preserved when an update fails.
+- Fix CAN panel bindings for newly loaded devices, embed PicoScope browser
+  metadata, and update the embedded AI runtime integration.
+- All 62 native checks pass across the full run and the affected-test rerun;
+  49 affected GUI checks, 207 ZoomIO Python tests, and 4,392 native ZoomIO
+  checks pass. Package integrity, fresh-extraction startup, all four bundled
+  plugin loads, and PicoScope simulated capture were verified.
+- Linux remains at 0.4.4 and macOS at Apple Silicon 0.4.2 and Intel 0.4.3.
+  Cross-host plugin qualification, clean Windows standard/N/KN installs, and
+  physical device verification remain incomplete. See the release notes.
+
 ## 0.4.4 Windows and Linux - 2026-10-10
 
 [Windows x64 and Linux x86_64 release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.4).

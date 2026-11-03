@@ -13,19 +13,18 @@ The current downloads for each platform are:
 | --- | --- | --- |
 | macOS Intel (x86_64), macOS 12+ | 0.4.3 | [freewili-gui-0.4.3-macos-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.3/freewili-gui-0.4.3-macos-x86_64.zip) |
 | macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.2 | [freewili-gui-0.4.2-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.2/freewili-gui-0.4.2-macos-arm64.zip) |
-| Windows (x64) | 0.4.4 | [fwcom-0.4.4.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom-0.4.4.zip) |
+| Windows (x64) | 0.4.5 | [fwcom-0.4.5.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/fwcom-0.4.5.zip) |
 | Linux (x86_64) | 0.4.4 | [fwcom-0.4.4-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom-0.4.4-linux-x86_64.zip) or [fwcom_0.4.4_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom_0.4.4_amd64.deb) |
 
-Windows and Linux 0.4.4 add GridCalc spreadsheets to Graphical Panels, including
-formulas, workbook import/export, app signals, and script/WiliBlock actions.
-They also include PCAP-backed LIDAR views, improvements to panel editing,
-control behavior and help, and an XML memory-reader boundary fix. See the
-[0.4.4 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.4)
-for verification results and platform limitations.
+Windows 0.4.5 adds ZoomIO packet FIFO support, WiliBlocks live values and AI
+Action steps, saved Scripts, and a searchable plugin browser. It also updates
+AI project templates, firmware-updater support, and CAN panel bindings. See the
+[0.4.5 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5)
+for verification results and known limitations.
 
-The current macOS downloads remain Apple Silicon 0.4.2 and Intel 0.4.3.
-They do not include the new GridCalc changes; a 0.4.4 macOS build has not yet
-been verified. Firmware and CM0 operating-system images are separate downloads.
+Linux remains at 0.4.4, and macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3.
+Version 0.4.5 has not been built or verified on Linux or macOS. Firmware and
+CM0 operating-system images are separate downloads.
 
 **Wi-Fi & BT capture:** use a FreeWili 2 connected by USB with standard
 ESP32/wifiCPU firmware **[Bottlenose v10](https://github.com/freewili/FREE-WILi2-Firmware/releases/tag/v10) or newer**. Capture is built in; the old
@@ -39,8 +38,8 @@ remain available while Wi-Fi is busy.
 
 ### Windows (x64)
 
-1. Download [fwcom-0.4.4.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom-0.4.4.zip)
-   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/SHA256SUMS-windows.txt).
+1. Download [fwcom-0.4.5.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/fwcom-0.4.5.zip)
+   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/SHA256SUMS-windows.txt).
 2. Extract it to a folder you can write to, such as your Documents or Desktop
    folder. The app stores its `data\` folder and settings next to `fwcom.exe`,
    so `C:\Program Files` will not work.
@@ -60,7 +59,7 @@ Notes:
   path does not need it.
 - PicoScope hardware requires its PicoSDK runtime and device driver. HackRF
   is not included in this package. Rust Wasm requires a separate Rust toolchain.
-- Read the [0.4.4 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.4)
+- Read the [0.4.5 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5)
   for firmware requirements, verification results, and known limitations.
 
 ### Linux applications on FreeWili 2
