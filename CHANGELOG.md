@@ -1,5 +1,27 @@
 # Release notes
 
+## 0.4.6 Windows and Linux - 2026-12-01
+
+[Windows x64 and Linux x86_64 release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6).
+
+- Firmware Updater installs FreeWili 2 firmware with the new ESP32 (wifiCPU)
+  flash layout, which firmware v12-preview.1 and later need, and removes its
+  temporary folder from the board's SD card after a wifiCPU update.
+- FPGA Workbench: Verilog editing, build and lint, `.fwfpga` packing and
+  loading, and seven example designs; an FPGA section in the IO view.
+- Plotter view, and built-in App Signals for every sensor.
+- WiliBlocks live grid, undo and redo, step clipboard, block export and import,
+  find, validate and notes; Menu Action steps wait for their reply; WiliPy.
+- AI Workbench: bundled local model engine. ELMOS E522.94 serial lighting.
+- Windows: 63 of 64 native checks pass. Linux: 41 of 43. The
+  `aiworkbench_transport` check fails on both and is not root-caused, so AI
+  Workbench agents that use the GUI's own tools may not start. From a fresh
+  Windows extraction the Firmware Updater installed and verified a wifiCPU
+  image on a FreeWili 2.
+- macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3. The GUI end-to-end
+  suite, plugin loading, the AI Workbench in use, and clean-machine installs
+  were not verified for 0.4.6. See the release notes.
+
 ## 0.4.5 Windows - 2026-11-03
 
 [Windows x64 release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5).

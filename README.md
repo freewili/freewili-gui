@@ -13,18 +13,20 @@ The current downloads for each platform are:
 | --- | --- | --- |
 | macOS Intel (x86_64), macOS 12+ | 0.4.3 | [freewili-gui-0.4.3-macos-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.3/freewili-gui-0.4.3-macos-x86_64.zip) |
 | macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.2 | [freewili-gui-0.4.2-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.2/freewili-gui-0.4.2-macos-arm64.zip) |
-| Windows (x64) | 0.4.5 | [fwcom-0.4.5.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/fwcom-0.4.5.zip) |
-| Linux (x86_64) | 0.4.4 | [fwcom-0.4.4-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom-0.4.4-linux-x86_64.zip) or [fwcom_0.4.4_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom_0.4.4_amd64.deb) |
+| Windows (x64) | 0.4.6 | [fwcom-0.4.6.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6.zip) |
+| Linux (x86_64) | 0.4.6 | [fwcom-0.4.6-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6-linux-x86_64.zip) or [fwcom_0.4.6_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom_0.4.6_amd64.deb) |
 
-Windows 0.4.5 adds ZoomIO packet FIFO support, WiliBlocks live values and AI
-Action steps, saved Scripts, and a searchable plugin browser. It also updates
-AI project templates, firmware-updater support, and CAN panel bindings. See the
-[0.4.5 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5)
+Version 0.4.6 for Windows and Linux adds the FPGA Workbench, a Plotter view,
+WiliBlocks editing features and WiliPy, a bundled local model engine for the AI
+Workbench, and ELMOS E522.94 lighting. **FreeWili 2 firmware v12-preview.1 and
+later need 0.4.6**: the Firmware Updater in earlier versions refuses that
+firmware's new ESP32 flash layout. See the
+[0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
 for verification results and known limitations.
 
-Linux remains at 0.4.4, and macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3.
-Version 0.4.5 has not been built or verified on Linux or macOS. Firmware and
-CM0 operating-system images are separate downloads.
+macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3; version 0.4.6 has not
+been built or verified on macOS. Firmware and CM0 operating-system images are
+separate downloads.
 
 **Wi-Fi & BT capture:** use a FreeWili 2 connected by USB with standard
 ESP32/wifiCPU firmware **[Bottlenose v10](https://github.com/freewili/FREE-WILi2-Firmware/releases/tag/v10) or newer**. Capture is built in; the old
@@ -38,8 +40,8 @@ remain available while Wi-Fi is busy.
 
 ### Windows (x64)
 
-1. Download [fwcom-0.4.5.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/fwcom-0.4.5.zip)
-   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.5/SHA256SUMS-windows.txt).
+1. Download [fwcom-0.4.6.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6.zip)
+   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-windows.txt).
 2. Extract it to a folder you can write to, such as your Documents or Desktop
    folder. The app stores its `data\` folder and settings next to `fwcom.exe`,
    so `C:\Program Files` will not work.
@@ -59,7 +61,7 @@ Notes:
   path does not need it.
 - PicoScope hardware requires its PicoSDK runtime and device driver. HackRF
   is not included in this package. Rust Wasm requires a separate Rust toolchain.
-- Read the [0.4.5 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.5)
+- Read the [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
   for firmware requirements, verification results, and known limitations.
 
 ### Linux applications on FreeWili 2
@@ -72,14 +74,14 @@ require compatible Main firmware and a CM0 image with the matching bridge.
 
 ### Linux (x86_64)
 
-Install the [Debian package](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/fwcom_0.4.4_amd64.deb)
-with `sudo apt install ./fwcom_0.4.4_amd64.deb`, which pulls in the system libraries and adds
+Install the [Debian package](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom_0.4.6_amd64.deb)
+with `sudo apt install ./fwcom_0.4.6_amd64.deb`, which pulls in the system libraries and adds
 a launcher, or use the portable ZIP. Verify either against
-[SHA256SUMS-linux.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.4/SHA256SUMS-linux.txt).
+[SHA256SUMS-linux.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-linux.txt).
 
-1. Download `fwcom-0.4.4-linux-x86_64.zip` and extract it to a folder you can write to (for example your home directory). The app writes its `data/` folder and settings next to the `fwcom` binary; if that folder is read-only it falls back to `~/.local/share/fwcom`.
+1. Download `fwcom-0.4.6-linux-x86_64.zip` and extract it to a folder you can write to (for example your home directory). The app writes its `data/` folder and settings next to the `fwcom` binary; if that folder is read-only it falls back to `~/.local/share/fwcom`.
 2. Install the system libraries the build links against. On Debian 13:
-   `sudo apt install libavcodec61 libavformat61 libavutil59 libswresample5 libswscale8 libsqlite3-0 libegl1 libssl3t64 libbrotli1 libudev1 libglib2.0-0t64`
+   `sudo apt install libavcodec61 libavformat61 libavutil59 libswresample5 libswscale8 libsqlite3-0 libegl1 libssl3t64 libbrotli1 libudev1 libglib2.0-0t64 libcurl4t64 libdbus-1-3 libgomp1 libvulkan1 libx11-6 libxrandr2`
    (older Ubuntu releases ship different FFmpeg package versions; the exact sonames the binary needs are listed in `README-linux.txt` inside the zip.)
 3. Run `./fwcom`.
 
@@ -95,7 +97,7 @@ Notes:
 - Firmware Updater requires USB permissions and a mounted recovery volume
   (`udisks2` when no desktop automounter is available). Display's debug-probe
   fallback requires Raspberry Pi OpenOCD with `rp2350.cfg`; OpenOCD is not bundled.
-- See [0.4.4 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.4)
+- See [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
   for validation and known limitations.
 
 ### macOS (Intel / x86_64)
