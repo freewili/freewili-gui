@@ -12,11 +12,11 @@ The current downloads for each platform are:
 | Platform | Version | Download |
 | --- | --- | --- |
 | macOS Intel (x86_64), macOS 12+ | 0.4.3 | [freewili-gui-0.4.3-macos-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.3/freewili-gui-0.4.3-macos-x86_64.zip) |
-| macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.2 | [freewili-gui-0.4.2-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.2/freewili-gui-0.4.2-macos-arm64.zip) |
+| macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.6 | [freewili-gui-0.4.6-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/freewili-gui-0.4.6-macos-arm64.zip) |
 | Windows (x64) | 0.4.6 | [fwcom-0.4.6.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6.zip) |
 | Linux (x86_64) | 0.4.6 | [fwcom-0.4.6-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6-linux-x86_64.zip) or [fwcom_0.4.6_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom_0.4.6_amd64.deb) |
 
-Version 0.4.6 for Windows and Linux adds the FPGA Workbench, a Plotter view,
+Version 0.4.6 for Windows, Linux and macOS Apple Silicon adds the FPGA Workbench, a Plotter view,
 WiliBlocks editing features and WiliPy, a bundled local model engine for the AI
 Workbench, and ELMOS E522.94 lighting. **FreeWili 2 firmware v12-preview.1 and
 later need 0.4.6**: the Firmware Updater in earlier versions refuses that
@@ -24,9 +24,9 @@ firmware's new ESP32 flash layout. See the
 [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
 for verification results and known limitations.
 
-macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3; version 0.4.6 has not
-been built or verified on macOS. Firmware and CM0 operating-system images are
-separate downloads.
+Intel Macs remain at 0.4.3. On macOS, 0.4.6 was built, packaged and started,
+but no device operation was run on a Mac. Firmware and CM0 operating-system
+images are separate downloads.
 
 **Wi-Fi & BT capture:** use a FreeWili 2 connected by USB with standard
 ESP32/wifiCPU firmware **[Bottlenose v10](https://github.com/freewili/FREE-WILi2-Firmware/releases/tag/v10) or newer**. Capture is built in; the old
@@ -114,8 +114,8 @@ for installation details and known limitations.
 Requires an Apple Silicon Mac running macOS 26.0 or later. This build does not
 run on Intel Macs.
 
-1. Download [freewili-gui-0.4.2-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.2/freewili-gui-0.4.2-macos-arm64.zip)
-   and verify it against [SHA256SUMS-macos.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.2/SHA256SUMS-macos.txt).
+1. Download [freewili-gui-0.4.6-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/freewili-gui-0.4.6-macos-arm64.zip)
+   and verify it against [SHA256SUMS-macos.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-macos.txt).
 2. Extract the ZIP and move **FreeWili GUI.app** to Applications.
 
 Notes:
@@ -134,8 +134,11 @@ Notes:
   on a Mac.
 - Mac SD-reader authorization is fixed, but complete SD imaging and subsequent
   Linux boot remain unverified.
+- In 0.4.6, offline maps are not available on macOS, and views that compile
+  custom shaders need a system-wide MoltenVK install. The Firmware Updater was
+  not run on a Mac for 0.4.6.
 - HackRF and PicoScope plugins are not included. See the
-  [0.4.2 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.2) for details and known limitations.
+  [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6) for details and known limitations.
 
 ## Creating plugins
 

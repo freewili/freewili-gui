@@ -1,8 +1,8 @@
 # Release notes
 
-## 0.4.6 Windows and Linux - 2026-12-01
+## 0.4.6 Windows, Linux and macOS - 2026-12-01
 
-[Windows x64 and Linux x86_64 release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6).
+[Windows x64, Linux x86_64 and macOS Apple Silicon release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6).
 
 - Firmware Updater installs FreeWili 2 firmware with the new ESP32 (wifiCPU)
   flash layout, which firmware v12-preview.1 and later need, and removes its
@@ -14,15 +14,19 @@
   find, validate and notes; Menu Action steps wait for their reply; WiliPy.
 - AI Workbench: bundled local model engine. ELMOS E522.94 serial lighting.
 - Windows: 63 of 64 native checks pass. Linux: 41 of 43. The
-  `aiworkbench_transport` check fails on both because the test is out of
+  `aiworkbench_transport` check fails on every platform because the test is out of
   date: the agent now uses the application's compact tool endpoint, which the
   test's stand-in host does not serve. The agent was not run against the real
   application, so that path is unverified in use. From a fresh
   Windows extraction the Firmware Updater installed and verified a wifiCPU
   image on a FreeWili 2.
-- macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3. The GUI end-to-end
-  suite, plugin loading, the AI Workbench in use, and clean-machine installs
-  were not verified for 0.4.6. See the release notes.
+- macOS Apple Silicon (macOS 26.0 or later), added the same day: 29 of 35
+  native checks pass. The app is ad-hoc signed and a fresh extraction starts.
+  Offline maps are not available on macOS, and views that compile custom
+  shaders need a system-wide MoltenVK install. No device operation, including
+  the Firmware Updater, was run on a Mac. Intel Macs remain at 0.4.3.
+- The GUI end-to-end suite, plugin loading, the AI Workbench in use, and
+  clean-machine installs were not verified for 0.4.6. See the release notes.
 
 ## 0.4.5 Windows - 2026-11-03
 
