@@ -14,8 +14,10 @@
   find, validate and notes; Menu Action steps wait for their reply; WiliPy.
 - AI Workbench: bundled local model engine. ELMOS E522.94 serial lighting.
 - Windows: 63 of 64 native checks pass. Linux: 41 of 43. The
-  `aiworkbench_transport` check fails on both and is not root-caused, so AI
-  Workbench agents that use the GUI's own tools may not start. From a fresh
+  `aiworkbench_transport` check fails on both because the test is out of
+  date: the agent now uses the application's compact tool endpoint, which the
+  test's stand-in host does not serve. The agent was not run against the real
+  application, so that path is unverified in use. From a fresh
   Windows extraction the Firmware Updater installed and verified a wifiCPU
   image on a FreeWili 2.
 - macOS remains at Apple Silicon 0.4.2 and Intel 0.4.3. The GUI end-to-end
