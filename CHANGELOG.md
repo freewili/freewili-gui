@@ -1,5 +1,30 @@
 # Release notes
 
+## 0.4.7 Windows, Linux and macOS - 2026-12-02
+
+[Windows x64, Linux x86_64 and macOS Apple Silicon release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.7).
+
+- macOS: the Firmware Updater writes Main through the recovery disk without
+  mounting it. A Main update from the 0.4.6 macOS app could stop partway and
+  leave the board without a working Main application; use 0.4.7. macOS asks
+  for an administrator password for each Main update.
+- Linux and macOS: saving an existing file replaces it instead of appending.
+- The video player no longer crashes when a tutorial video is closed, and
+  64-bit numbers print correctly on Linux and macOS.
+- WiliBlocks: a Wait step shows its real value, and a Menu Action step waits
+  for its reply instead of giving up after 10 ms.
+- AI Workbench: Generate delivers its prompt to Claude, and Claude accepts the
+  application's tool list.
+- Simulator text editor: saving a shorter file no longer leaves the old tail.
+- macOS now carries offline maps, custom-shader views without MoltenVK, the
+  PicoScope plugin, Keychain storage for API keys and USB plug detection.
+- Native checks: Windows 64 of 64, Linux 43 of 43, macOS 46 of 46. On each
+  platform no GUI end-to-end test that passed on the previous build fails.
+  From the packaged macOS app the Firmware Updater installed Main, Display
+  and wifiCPU on a FreeWili 2. No device was attached to the Windows or Linux
+  build machines for 0.4.7.
+- Known issue: the Wasm C++ editor's Doc pane shows "(doc file not found)".
+
 ## 0.4.6 Windows, Linux and macOS - 2026-12-01
 
 [Windows x64, Linux x86_64 and macOS Apple Silicon release](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6).

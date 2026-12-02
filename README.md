@@ -12,21 +12,20 @@ The current downloads for each platform are:
 | Platform | Version | Download |
 | --- | --- | --- |
 | macOS Intel (x86_64), macOS 12+ | 0.4.3 | [freewili-gui-0.4.3-macos-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.3/freewili-gui-0.4.3-macos-x86_64.zip) |
-| macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.6 | [freewili-gui-0.4.6-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/freewili-gui-0.4.6-macos-arm64.zip) |
-| Windows (x64) | 0.4.6 | [fwcom-0.4.6.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6.zip) |
-| Linux (x86_64) | 0.4.6 | [fwcom-0.4.6-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6-linux-x86_64.zip) or [fwcom_0.4.6_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom_0.4.6_amd64.deb) |
+| macOS Apple Silicon (arm64), macOS 26.0+ | 0.4.7 | [freewili-gui-0.4.7-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/freewili-gui-0.4.7-macos-arm64.zip) |
+| Windows (x64) | 0.4.7 | [fwcom-0.4.7.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/fwcom-0.4.7.zip) |
+| Linux (x86_64) | 0.4.7 | [fwcom-0.4.7-linux-x86_64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/fwcom-0.4.7-linux-x86_64.zip) or [fwcom_0.4.7_amd64.deb](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/fwcom_0.4.7_amd64.deb) |
 
-Version 0.4.6 for Windows, Linux and macOS Apple Silicon adds the FPGA Workbench, a Plotter view,
-WiliBlocks editing features and WiliPy, a bundled local model engine for the AI
-Workbench, and ELMOS E522.94 lighting. **FreeWili 2 firmware v12-preview.1 and
-later need 0.4.6**: the Firmware Updater in earlier versions refuses that
-firmware's new ESP32 flash layout. See the
-[0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
-for verification results and known limitations.
+Version 0.4.7 for Windows, Linux and macOS Apple Silicon fixes the Main
+firmware update on macOS, file saves that appended instead of replacing on
+Linux and macOS, WiliBlocks Wait and Menu Action timing, and AI Workbench
+Generate with Claude. The macOS package now carries offline maps and the
+PicoScope plugin. **Mac users should move to 0.4.7 before updating Main
+firmware.** FreeWili 2 firmware v12-preview.1 and later need 0.4.6 or later.
+See the [0.4.7 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.7).
 
-Intel Macs remain at 0.4.3. On macOS, 0.4.6 was built, packaged and started,
-but no device operation was run on a Mac. Firmware and CM0 operating-system
-images are separate downloads.
+Intel Macs remain at 0.4.3. Firmware and CM0 operating-system images are
+separate downloads.
 
 **Wi-Fi & BT capture:** use a FreeWili 2 connected by USB with standard
 ESP32/wifiCPU firmware **[Bottlenose v10](https://github.com/freewili/FREE-WILi2-Firmware/releases/tag/v10) or newer**. Capture is built in; the old
@@ -40,8 +39,8 @@ remain available while Wi-Fi is busy.
 
 ### Windows (x64)
 
-1. Download [fwcom-0.4.6.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom-0.4.6.zip)
-   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-windows.txt).
+1. Download [fwcom-0.4.7.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/fwcom-0.4.7.zip)
+   and verify it against [SHA256SUMS-windows.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/SHA256SUMS-windows.txt).
 2. Extract it to a folder you can write to, such as your Documents or Desktop
    folder. The app stores its `data\` folder and settings next to `fwcom.exe`,
    so `C:\Program Files` will not work.
@@ -61,8 +60,8 @@ Notes:
   path does not need it.
 - PicoScope hardware requires its PicoSDK runtime and device driver. HackRF
   is not included in this package. Rust Wasm requires a separate Rust toolchain.
-- Read the [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
-  for firmware requirements, verification results, and known limitations.
+- Read the [0.4.7 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.7)
+  for what changed.
 
 ### Linux applications on FreeWili 2
 
@@ -74,12 +73,12 @@ require compatible Main firmware and a CM0 image with the matching bridge.
 
 ### Linux (x86_64)
 
-Install the [Debian package](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/fwcom_0.4.6_amd64.deb)
-with `sudo apt install ./fwcom_0.4.6_amd64.deb`, which pulls in the system libraries and adds
+Install the [Debian package](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/fwcom_0.4.7_amd64.deb)
+with `sudo apt install ./fwcom_0.4.7_amd64.deb`, which pulls in the system libraries and adds
 a launcher, or use the portable ZIP. Verify either against
-[SHA256SUMS-linux.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-linux.txt).
+[SHA256SUMS-linux.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/SHA256SUMS-linux.txt).
 
-1. Download `fwcom-0.4.6-linux-x86_64.zip` and extract it to a folder you can write to (for example your home directory). The app writes its `data/` folder and settings next to the `fwcom` binary; if that folder is read-only it falls back to `~/.local/share/fwcom`.
+1. Download `fwcom-0.4.7-linux-x86_64.zip` and extract it to a folder you can write to (for example your home directory). The app writes its `data/` folder and settings next to the `fwcom` binary; if that folder is read-only it falls back to `~/.local/share/fwcom`.
 2. Install the system libraries the build links against. On Debian 13:
    `sudo apt install libavcodec61 libavformat61 libavutil59 libswresample5 libswscale8 libsqlite3-0 libegl1 libssl3t64 libbrotli1 libudev1 libglib2.0-0t64 libcurl4t64 libdbus-1-3 libgomp1 libvulkan1 libx11-6 libxrandr2`
    (older Ubuntu releases ship different FFmpeg package versions; the exact sonames the binary needs are listed in `README-linux.txt` inside the zip.)
@@ -97,8 +96,8 @@ Notes:
 - Firmware Updater requires USB permissions and a mounted recovery volume
   (`udisks2` when no desktop automounter is available). Display's debug-probe
   fallback requires Raspberry Pi OpenOCD with `rp2350.cfg`; OpenOCD is not bundled.
-- See [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6)
-  for validation and known limitations.
+- See [0.4.7 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.7)
+  for what changed.
 
 ### macOS (Intel / x86_64)
 
@@ -114,8 +113,8 @@ for installation details and known limitations.
 Requires an Apple Silicon Mac running macOS 26.0 or later. This build does not
 run on Intel Macs.
 
-1. Download [freewili-gui-0.4.6-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/freewili-gui-0.4.6-macos-arm64.zip)
-   and verify it against [SHA256SUMS-macos.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.6/SHA256SUMS-macos.txt).
+1. Download [freewili-gui-0.4.7-macos-arm64.zip](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/freewili-gui-0.4.7-macos-arm64.zip)
+   and verify it against [SHA256SUMS-macos.txt](https://github.com/freewili/freewili-gui/releases/download/v0.4.7/SHA256SUMS-macos.txt).
 2. Extract the ZIP and move **FreeWili GUI.app** to Applications.
 
 Notes:
@@ -127,18 +126,19 @@ Notes:
   libraries are bundled. Homebrew is not required for the included tools.
 - Projects and settings are stored in
   `~/Library/Application Support/FreeWili GUI/`.
-- Display debug-probe recovery requires separate Raspberry Pi OpenOCD with
-  RP2350 scripts; it is not bundled.
+- Raspberry Pi OpenOCD with RP2350 scripts is bundled for Display debug-probe
+  recovery.
 - An OG running ogfw connected over USB on a Mac. The OG **Firmware** tab, the
   Wi-Fi connection and network search have not yet been run against hardware
   on a Mac.
 - Mac SD-reader authorization is fixed, but complete SD imaging and subsequent
   Linux boot remain unverified.
-- In 0.4.6, offline maps are not available on macOS, and views that compile
-  custom shaders need a system-wide MoltenVK install. The Firmware Updater was
-  not run on a Mac for 0.4.6.
-- HackRF and PicoScope plugins are not included. See the
-  [0.4.6 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.6) for details and known limitations.
+- A Main firmware update asks for an administrator password, because it
+  writes to the board's recovery disk directly. In 0.4.7 the Firmware Updater
+  installed Main, Display and wifiCPU on a FreeWili 2 from the packaged app.
+- The PicoScope plugin is included; the hardware needs its PicoSDK runtime.
+  The HackRF plugin is not included. See the
+  [0.4.7 release notes](https://github.com/freewili/freewili-gui/releases/tag/v0.4.7).
 
 ## Creating plugins
 
